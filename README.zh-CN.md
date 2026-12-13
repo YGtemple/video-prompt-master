@@ -6,6 +6,8 @@
 
 # video-prompt-master
 
+**原创技能设计：YGtemple**
+
 四套视频提示词生成器——电商 TVC、宋式田园、中式巨物、高燃打斗。
 
 <sub>Skill · 提示词生成</sub>

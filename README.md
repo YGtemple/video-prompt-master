@@ -6,6 +6,8 @@
 
 # video-prompt-master
 
+**Original skill design: YGtemple**
+
 Four prompt generators for video — commercial TVC, Song-dynasty pastoral, monumental Chinese, and high-energy action.
 
 <sub>Skill · prompt generation</sub>
